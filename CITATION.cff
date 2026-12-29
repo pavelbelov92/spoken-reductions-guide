@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Spoken Reductions & Connected Speech Guide (FR, ES, DE, JA, EN)"
+message: "If you use this reference or dataset in teaching materials or research, please cite it as below."
+type: dataset
+authors:
+  - family-names: Belov
+    given-names: Pavel
+url: "https://github.com/pavelbelov92/spoken-reductions-guide"
+repository-code: "https://github.com/pavelbelov92/spoken-reductions-guide"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-29"
+keywords:
+  - language learning
+  - connected speech
+  - spoken reductions
+  - shadowing
+  - listening comprehension
+  - phonetics
+  - dictation
