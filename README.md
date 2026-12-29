@@ -1,5 +1,7 @@
 # Spoken Reductions & Connected Speech Guide (FR, ES, DE, JA, EN)
 
+[![DOI](https://zenodo.org/badge/github/1516774307.svg)](https://doi.org/10.5281/zenodo.25759268)
+
 **Connected speech reductions** are the sound changes (dropped vowels, elided consonants, and fused syllables) that happen when native speakers talk at everyday speed. They explain why learners who can read at B1 or B2 still miss common phrases in podcasts, films, and YouTube clips.
 
 This open reference (**CC BY 4.0**) collects high-frequency spoken reductions across **French, Spanish, German, Japanese, and English**, a machine-readable CSV dataset (`data/reductions.csv`), and a repeatable 10-minute shadowing and self-dictation routine.
